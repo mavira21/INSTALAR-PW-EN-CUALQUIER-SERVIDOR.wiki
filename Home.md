@@ -1,0 +1,1 @@
+Welcome to the INSTALAR-PW-EN-CUALQUIER-SERVIDOR wiki!
